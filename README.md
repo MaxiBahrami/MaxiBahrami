@@ -8,15 +8,24 @@
 <h1 align="center">Hi there, I'm <a href="https://your-website.com">Maximilian</a> 👋</h1>
 
 <!-- Short description -->
-<p align="center">Once upon a time, many years ago, I was a child who loved computers, gaming, and anything digital. I started downloading and installing apps and programs, experimenting with them out of pure curiosity. A few years later, I already knew how to work with almost any app on a PC or mobile phone. I was incredibly curious, but at the time, I didn’t fully understand what fueled that curiosity—until I heard about Java. This was about fifteen years ago, and it sparked my journey into programming.
+<p align="center">I am a multidisciplinary professional working at the intersection of technology, security, and healthcare.
 
-I began learning Java and writing code. Back then, programming wasn’t as accessible as it is today. I had to rely on books and articles to teach myself. Despite the challenges, I loved the process of learning, being creative, writing code, and testing it. When my odd bits of code actually worked, I felt an immense sense of joy and wanted to hug everyone around me out of excitement.
+My journey into technology began at an early age, driven by curiosity and determination. With limited resources, I independently explored programming fundamentals and developed a strong foundation in software and systems thinking. This passion led me to formal studies in Network Technology and Web Development, where I gained hands-on experience in infrastructure, system configuration, and application development.
 
-I continued my journey, learning more and more along the way. I went to university to deepen my understanding of data and systems, but it still wasn’t enough for me. I pursued additional knowledge in web development, combining it with my academic studies.
+I have also studied Computing at Arden University (UK), strengthening my expertise in software engineering, distributed systems, cybersecurity principles, and research-based technical analysis.
 
-I absolutely LOVE creating, developing, and programming. It’s not just a profession for me—it’s a passion that has shaped my life.
+Alongside my technical background, I am pursuing Nursing studies, giving me a structured understanding of healthcare systems, patient safety, and clinical environments.
 
+My long-term academic and professional goals include specializing in Cybersecurity and pursuing a Master’s degree in Nursing. By combining advanced security knowledge with healthcare expertise, I aim to contribute to secure digital health infrastructure, clinical information systems, and technology-driven patient safety at a strategic level.
 
+Core focus areas:
+• Network infrastructure and cybersecurity
+• Secure system design
+• Software development and system architecture
+• Healthcare systems and clinical environments
+• Risk management and digital resilience
+
+I am driven by long-term vision, disciplined growth, and the ambition to build systems that are both technically robust and socially meaningful.I am a multidisciplinary p
 </p>
 
 <!-- Social media links -->
