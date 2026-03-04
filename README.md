@@ -40,17 +40,17 @@ I am driven by long-term vision, disciplined growth, and the ambition to build s
 <!-- About Me Section -->
 ## 👨‍💻 About Me
 
-- 🔭 I’m currently working in **Apotea**
-- 🌱 I’m currently learning **programming**
+- 🔭 I’m currently **Studying**
+- 🌱 I’m currently Preparing for **Cyber Security MSc**
 - 👯 I’m looking to collaborate on **Open Source Projects**
 - 🤔 I’m looking for help with **Problem or Project you're facing**
 - 💬 Ask me about **anything**
 - 📫 How to reach me: **[maxibahrami@gmail.com](mailto:maxibahrami@gmail.com)**
-- 😄 Pronouns: **they/them** 
+- 😄 Pronouns: **He/Him** 
 - ⚡ Fun fact: **I have been in eighteen countries**
 
 <!-- Technologies & Tools -->
-## 🛠️ Programming languages:  HTML , CSS , JavaScript , TypeScript , Python , PHP , Java , C#
+## 🛠️ Programming languages:  HTML , CSS , JavaScript , TypeScript , Python , PHP , Java , C# and many more
 ## Front-End Development:     React , Angular
 ## CSS Frameworks and Libraries: CSS , SCSS , Bootstrap
 ## Back-End Development:  Node.js , Express.js , ASP.NET Core (C#) 
