@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Maximilian 👋</h1>
-<h3 align="center">Forward Deployed Engineer @ ElevenLabs · Founder of Maxel Digital Solutions · Full-stack developer</h3>
+<h1 align="center">Hi, I'm Maximilian Bahrami 👋</h1>
+<h3 align="center">Forward Deployed Engineer @ ElevenLabs · Real-time voice AI · Founder, Maxel Digital Solutions</h3>
 
 <p align="center">
   <a href="https://maximilianbahrami.com"><img src="https://img.shields.io/badge/Website-maximilianbahrami.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
