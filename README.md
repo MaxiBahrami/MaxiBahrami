@@ -92,13 +92,5 @@ Based in Stockholm, Sweden 🇸🇪 · Open to remote and hybrid work.
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaxiBahrami&show_icons=true&count_private=true&theme=transparent&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxiBahrami&layout=compact&theme=transparent&hide_border=true" />
-</p>
-
----
 
 <p align="center">💬 Want to talk voice AI, real-time audio or a web project? <a href="mailto:maxibahrami@gmail.com">Get in touch</a>.</p>
