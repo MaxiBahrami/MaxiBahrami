@@ -86,9 +86,10 @@ Based in Stockholm, Sweden 🇸🇪 · Open to remote and hybrid work.
 ---
 
 ### 🎓 Education
-- **Computing**, Arden University (UK)
-- Network Technology & Web Development
-- Nursing programme (ongoing)
+- **BSc Computing**, Arden University (UK) · 2025 – 2026
+- **BSc Nursing (Sjuksköterskeprogrammet, 180 ECTS)**, Örebro University · 2025 – 2028 (ongoing)
+- **Web Development** (Higher Vocational Education, YH-examen), TUC Yrkeshögskola · 2022 – 2025
+- **Diploma in Network Technology** (Nätverkstekniker), Astar · 2022
 
 ---
 
