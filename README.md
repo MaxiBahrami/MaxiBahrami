@@ -76,7 +76,7 @@ Based in Stockholm, Sweden 🇸🇪 · Open to remote and hybrid work.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Edufy.education** | Education platform with a student hub, teacher profiles and favourite-tools spotlight, deployed on Render | C#, ASP.NET, CSS |
+| **Biruni.pro** | Education platform with a student hub, teacher profiles and favourite-tools spotlight, deployed on Render | C#, ASP.NET, CSS |
 | **Jaktharry** | Full-stack app with a separate React front-end client | React, JavaScript |
 | **min-ekonomi** | Standalone personal-finance app for budgets, debts and payments | JavaScript, SQLite |
 | **Arbetsförmedling** | Job-matching web application | ASP.NET (C#) |
