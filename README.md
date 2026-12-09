@@ -1,76 +1,104 @@
-<!-- Header with a professional banner image -->
+<h1 align="center">Hi, I'm Maximilian 👋</h1>
+<h3 align="center">Forward Deployed Engineer @ ElevenLabs · Founder of Maxel Digital Solutions · Full-stack developer</h3>
+
 <p align="center">
-  <img src="https://www.itw.com.np/public/uploads/slider/93a8fc29997bb9cadfa45e06e9be0a13.1575203243.png" alt="Banner Image" />
+  <a href="https://maximilianbahrami.com"><img src="https://img.shields.io/badge/Website-maximilianbahrami.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/maximilian-bahrami-1086231b3/"><img src="https://img.shields.io/badge/LinkedIn-Maximilian%20Bahrami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:maxibahrami@gmail.com"><img src="https://img.shields.io/badge/Email-maxibahrami%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-
-<!-- Greeting -->
-<h1 align="center">Hi there, I'm Maximilian 👋</h1>
-
-<!-- Short description -->
-<p align="center">I am a multidisciplinary professional working at the intersection of technology, security, and healthcare.
-
-My journey into technology began at an early age, driven by curiosity and determination. With limited resources, I independently explored programming fundamentals and developed a strong foundation in software and systems thinking. This passion led me to formal studies in Network Technology and Web Development, where I gained hands-on experience in infrastructure, system configuration, and application development.
-
-I have also studied Computing at Arden University (UK), strengthening my expertise in software engineering, distributed systems, cybersecurity principles, and research-based technical analysis.
-
-Alongside my technical background, I am pursuing Nursing studies, giving me a structured understanding of healthcare systems, patient safety, and clinical environments.
-
-My long-term academic and professional goals include specializing in Cybersecurity and pursuing a Master’s degree in Nursing. By combining advanced security knowledge with healthcare expertise, I aim to contribute to secure digital health infrastructure, clinical information systems, and technology-driven patient safety at a strategic level.
-
-Core focus areas:
-
-- Network infrastructure and cybersecurity
-- Secure system design
-- Software development and system architecture
-- Healthcare systems and clinical environments
-- Risk management and digital resilience
-
-I am driven by long-term vision, disciplined growth, and the ambition to build systems that are both technically robust and socially meaningful.
-</p>
-
-<!-- Social media links -->
-<p align="center">
-
-  <a href="mailto:maxibahrami@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/max-bahrami-1086231b3"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<!-- About Me Section -->
-## 👨‍💻 About Me
-
-- 🔭 I’m currently **Studying**
-- 🌱 I’m currently Preparing for **Cyber Security MSc**
-- 👯 I’m looking to collaborate on **Open Source Projects**
-- 💬 Ask me about **anything**
-- 📫 How to reach me: **[maxibahrami@gmail.com](mailto:maxibahrami@gmail.com)**
-- 😄 Pronouns: **He/Him** 
-- ⚡ Fun fact: **I have been in eighteen countries**
-
-<!-- Technologies & Tools -->
-## 🛠️ Programming languages:  HTML , CSS , JavaScript , TypeScript , Python , PHP , Java , C# and many more
-## Front-End Development:     React , Angular
-## CSS Frameworks and Libraries: CSS , SCSS , Bootstrap
-## Back-End Development:  Node.js , Express.js , ASP.NET Core (C#) 
-## Databases: MySQL , SQLite , Microsoft SQL Server , MongoDB
-## Version Control: Git
-## Design and Prototyping Tools: Figma , Sketch ,  Adobe Photoshop
-## Miscellaneous: Payment Gateways:  Stripe , PayPal 
-
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node-dot-js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-<!-- Footer -->
 ---
 
-<p align="center">
-  <i>Let's connect and chat! Open to collaborations and interesting projects.</i>
-</p>
+### 🎙️ What I do
+
+I help companies get **real-time voice AI** into production. As a Forward Deployed Engineer at **ElevenLabs**, I work directly with enterprise partners. I turn their requirements into working voice integrations and feed what I learn back to the product team.
+
+I also run **Maxel Digital Solutions**, a studio that plans, designs and builds websites, web apps and e-commerce for businesses.
+
+Based in Stockholm, Sweden 🇸🇪 · Open to remote and hybrid work.
+
+---
+
+### 💼 Experience
+
+**Forward Deployed Engineer: ElevenLabs** · *Oct 2026 – present · Remote*
+- **Enterprise voice AI integrations:** custom voice workflows and real-time streaming architectures built on the ElevenLabs API and ElevenAgents SDK
+- **Rapid prototyping:** low-latency proof-of-concept apps in Python, TypeScript and React that speed up client onboarding
+- **Technical optimisation:** solving implementation bottlenecks, Web Audio API latency and audio-stream handling for enterprise partners
+- **Product feedback loop:** turning customer technical feedback into actionable improvements for internal engineering teams
+
+**Founder & CEO: Maxel Digital Solutions** · *Jul 2025 – present · Stockholm*
+- Full-stack websites and web applications, from requirements to deployment
+- UI/UX design, e-commerce builds and business-system integrations
+- Performance optimisation and technical SEO
+
+**Healthcare:** I have worked in elderly care since 2023 alongside my studies and engineering work. It taught me how critical systems feel to the people who depend on them.
+
+---
+
+### 🛠️ Tech stack
+
+**Voice & real-time**
+![ElevenLabs](https://img.shields.io/badge/ElevenLabs%20API%20%26%20SDKs-000000?style=flat-square&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web%20Audio%20API-4A4A55?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
+
+**Languages**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS/SCSS](https://img.shields.io/badge/CSS%20%2F%20SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frameworks & backend**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**Data & tools**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+---
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Edufy.education** | Education platform with a student hub, teacher profiles and favourite-tools spotlight, deployed on Render | C#, ASP.NET, CSS |
+| **Jaktharry** | Full-stack app with a separate React front-end client | React, JavaScript |
+| **min-ekonomi** | Standalone personal-finance app for budgets, debts and payments | JavaScript, SQLite |
+| **Arbetsförmedling** | Job-matching web application | ASP.NET (C#) |
+| **Retro Arcade Team Game** | Team-built retro arcade game | JavaScript |
+| **Scientific Calculator** | Full scientific calculator in the browser | JavaScript |
+
+---
+
+### 🎓 Education
+- **Computing**, Arden University (UK)
+- Network Technology & Web Development
+- Nursing programme (ongoing)
+
+---
+
+### 📊 GitHub stats
 
 <p align="center">
-  <a href="https://github.com/MaxiBahrami"><img src="https://img.shields.io/github/followers/MaxiBahrami?label=Followers&style=social" alt="GitHub Badge"></a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MaxiBahrami&show_icons=true&count_private=true&theme=transparent&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxiBahrami&layout=compact&theme=transparent&hide_border=true" />
 </p>
+
+---
+
+<p align="center">💬 Want to talk voice AI, real-time audio or a web project? <a href="mailto:maxibahrami@gmail.com">Get in touch</a>.</p>
