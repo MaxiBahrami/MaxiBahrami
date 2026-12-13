@@ -77,7 +77,7 @@ Based in Stockholm, Sweden 🇸🇪 · Open to remote and hybrid work.
 | Project | What it is | Stack |
 |---|---|---|
 | **[Biruni.pro](https://biruni.pro)** | Live online tutoring platform (EDUFY). Students find a teacher and get a personal study plan with a timeline before the first lesson. Lessons run in a built-in lesson room with video, a shared whiteboard, notes and an automatic summary. Includes spaced-repetition review, quizzes, AI study tools, progress tracking and learning games, and teachers can sign up to teach and earn | C# / ASP.NET Core (.NET 10), Entity Framework Core, SQL Server, SignalR, JavaScript, CSS/SCSS, Capacitor (iOS & Android), Docker, Render |
-| **Other** | Smaller projects: Jaktharry (full-stack app with React client), min-ekonomi (personal finance), Arbetsförmedling (job matching), Retro Arcade Team Game and a Scientific Calculator | React, JavaScript, ASP.NET (C#), SQLite |
+| **Other** | Jaktharry (full-stack app with React client), min-ekonomi (personal finance), Arbetsförmedling (job matching), Retro Arcade Team Game and a Scientific Calculator | React, JavaScript, ASP.NET (C#), SQLite |
 
 ---
 
