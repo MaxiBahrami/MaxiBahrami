@@ -3,7 +3,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/marquee-dark.svg"><img alt="Real-time voice AI, enterprise integrations, streaming audio, low-latency prototypes, full-stack web apps, product design, Figma to production, e-commerce, technical SEO." src="assets/marquee-light.svg" width="100%"></picture>
 
 <p>
-  <a href="mailto:maxibahrami@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email maxibahrami@gmail.com" src="assets/btn-email-light.svg" height="38"></picture></a>&nbsp;
+  <a href="mailto:maximilianbahrami@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email maximilianbahrami@gmail.com" src="assets/btn-email-light.svg" height="38"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/maximilian-bahrami-1086231b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="38"></picture></a>&nbsp;
   <a href="https://biruni.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-biruni-dark.svg"><img alt="biruni.pro" src="assets/btn-biruni-light.svg" height="38"></picture></a>
 </p>
@@ -18,7 +18,7 @@ I also lead **Maxel Digital Solutions**, a studio in Stockholm that plans, desig
 
 Alongside my engineering work, I have worked in elderly care since 2023. Based in Stockholm and open to remote and hybrid collaboration.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg"><img alt="Currently. Building: Atlas on Biruni.pro, a city exploration game that starts on a real-time globe. Studying: BSc Nursing, Örebro University, 2025 to 2028. Running: Maxel Digital Solutions, a web studio in Stockholm." src="assets/currently-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg"><img alt="Currently. Building: Atlas on Biruni.pro, a city exploration game that starts on a real-time globe. Studying: BSc Nursing, Örebro University, 2025 to 2028, then a master's in cybersecurity at the University of Derby from February 2027. Running: Maxel Digital Solutions, a web studio in Stockholm." src="assets/currently-light.svg" width="100%"></picture>
 
 <br>
 
@@ -41,7 +41,7 @@ Alongside my engineering work, I have worked in elderly care since 2023. Based i
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg"><img alt="Selected work" src="assets/h-work-light.svg" width="100%"></picture>
 
-<a href="https://biruni.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-biruni-dark.svg"><img alt="Biruni.pro, an online tutoring platform. Students describe a goal, get matched with a teacher and receive a personal study plan before the first lesson. Lessons run in a built-in room with video, a shared whiteboard and notes, followed by an automatic summary and spaced-repetition review. Built with C#, ASP.NET Core, EF Core, SQL Server and SignalR, with iOS and Android apps through Capacitor." src="assets/work-biruni-light.svg" width="100%"></picture></a>
+<a href="https://biruni.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-biruni-dark.svg"><img alt="Biruni.pro, an online tutoring platform with teacher matching, personal study plans, a built-in lesson room and a Languages space where saved words become stars in a personal sky. A slideshow shows the language sky, the games, The Deep, finding a teacher, books, the study tools and the study plan." src="assets/work-biruni-light.svg" width="100%"></picture></a>
 
 <a href="https://maxibahrami.github.io/atlas-globe/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-atlas-dark.svg"><img alt="Atlas Globe, an open-source real-time Earth in the browser with the true position of the sun, NASA city lights, atmospheric scattering and yesterday's real clouds. Written in TypeScript and GLSL on raw WebGL2." src="assets/work-atlas-light.svg" width="100%"></picture></a>
 
@@ -75,10 +75,10 @@ Source code: [Atlas Globe](https://github.com/MaxiBahrami/atlas-globe), the [Jak
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-education-dark.svg"><img alt="Education" src="assets/h-education-light.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img alt="BSc Computing, Arden University UK, 2025 to 2026. BSc Nursing (Sjuksköterskeprogrammet, 180 ECTS), Örebro University, 2025 to 2028, in progress. Web Development, Higher Vocational Education (YH), TUC Yrkeshögskola, 2022 to 2025. Diploma in Network Technology (Nätverkstekniker), Astar, 2022." src="assets/education-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg"><img alt="Master's in Cybersecurity, University of Derby UK, 2027 to 2029, starting February 2027. BSc Computing, Arden University UK, 2025 to 2026. BSc Nursing (Sjuksköterskeprogrammet, 180 ECTS), Örebro University, 2025 to 2028, in progress. Web Development, Higher Vocational Education (YH), TUC Yrkeshögskola, 2022 to 2025. Diploma in Network Technology (Nätverkstekniker), Astar, 2022." src="assets/education-light.svg" width="100%"></picture>
 
 <br>
 
-<a href="mailto:maxibahrami@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img alt="Working on voice AI or a web product? Email maxibahrami@gmail.com" src="assets/contact-light.svg" width="100%"></picture></a>
+<a href="mailto:maximilianbahrami@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg"><img alt="Working on voice AI or a web product? Email maximilianbahrami@gmail.com" src="assets/contact-light.svg" width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg"><img alt="Maximilian Bahrami, Stockholm, Sweden, 2026" src="assets/signature-light.svg" width="100%"></picture>
