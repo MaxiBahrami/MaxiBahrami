@@ -54,15 +54,9 @@ Since 2023 I have also worked in elderly care alongside my studies. I'm open to 
   <img alt="Projects" src="assets/h-projects-light.svg" width="100%">
 </picture>
 
-<a href="https://biruni.pro"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/biruni-dark.svg">
-  <img alt="Biruni.pro: online tutoring where students find a teacher and get a personal study plan before the first lesson. Lessons run in a built-in room with video, a shared whiteboard and notes, and end with an automatic summary. Built with C#, ASP.NET Core, EF Core, SQL Server, SignalR, Capacitor and Docker." src="assets/biruni-light.svg" width="100%">
-</picture></a>
+<a href="https://biruni.pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/biruni-dark.svg"><img alt="Biruni.pro: online tutoring where students find a teacher and get a personal study plan before the first lesson. Lessons run in a built-in room with video, a shared whiteboard and notes, and end with an automatic summary. Built with C#, ASP.NET Core, EF Core, SQL Server, SignalR, Capacitor and Docker." src="assets/biruni-light.svg" width="100%"></picture></a>
 
-<a href="https://maxibahrami.github.io/atlas-globe/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
-  <img alt="Atlas Globe: a real-time Earth in the browser with the true sun position, day and night, city lights, atmospheric scattering and NASA close-ups. Written from scratch in TypeScript and GLSL on raw WebGL2." src="assets/atlas-light.svg" width="100%">
-</picture></a>
+<a href="https://maxibahrami.github.io/atlas-globe/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg"><img alt="Atlas Globe: a real-time Earth in the browser with the true sun position, day and night, city lights, atmospheric scattering and NASA close-ups. Written from scratch in TypeScript and GLSL on raw WebGL2." src="assets/atlas-light.svg" width="100%"></picture></a>
 
 Source for Atlas Globe: <a href="https://github.com/MaxiBahrami/atlas-globe">MaxiBahrami/atlas-globe</a>. Smaller projects: <a href="https://github.com/MaxiBahrami/Jaktharry-Client">Jaktharry</a> (React client for a full-stack app), min-ekonomi (personal finance), Arbetsförmedling (job matching), a retro arcade team game and a scientific calculator.
 
