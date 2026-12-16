@@ -18,7 +18,7 @@ I also lead **Maxel Digital Solutions**, a studio in Stockholm that plans, desig
 
 Alongside my engineering work, I have worked in elderly care since 2023. Based in Stockholm and open to remote and hybrid collaboration.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg"><img alt="Currently. Building: Atlas on Biruni.pro, a city exploration game that starts on a real-time globe. Studying: BSc Nursing, Örebro University, 2025 to 2028, then a master's in cybersecurity at the University of Derby from February 2027. Running: Maxel Digital Solutions, a web studio in Stockholm." src="assets/currently-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg"><img alt="Currently. Building: Atlas on Biruni.pro, a city exploration game that starts on a real-time globe. Studying: BSc Nursing, Örebro University, 2025 to 2028. Next, from February 2027: Master's in Cybersecurity, University of Derby, UK. Running: Maxel Digital Solutions, a web studio in Stockholm." src="assets/currently-light.svg" width="100%"></picture>
 
 <br>
 
@@ -48,20 +48,24 @@ Alongside my engineering work, I have worked in elderly care since 2023. Based i
 <a href="https://jaktharry-app.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-jaktharry-dark.svg"><img alt="JaktHarry, a members' app for a hunting association in Greater Stockholm, with news from national, regional and local branches and sign-up for activities such as hunts, shooting practice and dog training. Built with React, Node.js and MySQL together with Areej Sammour in 2024." src="assets/work-jaktharry-light.svg" width="100%"></picture></a>
 
 <details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-dark.svg"><img alt="More projects (5)" src="assets/more-light.svg" height="52" align="center"></picture></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/more-dark.svg"><img alt="More projects (7)" src="assets/more-light.svg" height="52" align="center"></picture></summary>
 <br>
 
-<a href="https://scientific-calculator.onrender.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-calc-dark.svg"><img alt="Scientific Calculator, 2024, JavaScript. A scientific calculator with trigonometry, functions, memory keys and degree and radian modes." src="assets/p-calc-light.svg" width="100%"></picture></a>
+<a href="https://biruni.pro/languages"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-blang-dark.svg"><img alt="Languages on Biruni.pro, 2026. One sky per language: every saved word becomes a star, bright while you remember it and amber as it starts to fade." src="assets/p-blang-light.svg" width="100%"></picture></a>
 
-<a href="https://maximilianbahrami.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-portfolio-dark.svg"><img alt="Portfolio, 2024, HTML, CSS and JavaScript. A personal portfolio site, also published as a free template that others can reuse." src="assets/p-portfolio-light.svg" width="100%"></picture></a>
+<a href="https://biruni.pro/game"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bgame-dark.svg"><img alt="Games on Biruni.pro, 2026. A daily circuit puzzle, a knowledge quiz and Edufy Keys, with XP, streaks and a leaderboard." src="assets/p-bgame-light.svg" width="100%"></picture></a>
 
-<a href="https://memorygamedev.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-memory-dark.svg"><img alt="Memory Game, 2024, HTML, CSS and JavaScript. A card memory game in the browser, with a retro game-themed landing page." src="assets/p-memory-light.svg" width="100%"></picture></a>
+<a href="https://biruni.pro/tools/deep"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bdeep-dark.svg"><img alt="The Deep on Biruni.pro, 2026. An ocean for what you learn in Python and JavaScript that shows what you are about to forget." src="assets/p-bdeep-light.svg" width="100%"></picture></a>
 
-<a href="https://github.com/MaxiBahrami/Maxel.store-Figma-file"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-maxel-dark.svg"><img alt="Maxel.store design, 2024, Figma. The full Figma design of Maxel.store: every component and colour, specified for a WordPress build." src="assets/p-maxel-light.svg" width="100%"></picture></a>
+<a href="https://biruni.pro/books"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bbooks-dark.svg"><img alt="Books on Biruni.pro, 2026. Books real teachers use in lessons, reviewed free textbooks and courses, and student offers." src="assets/p-bbooks-light.svg" width="100%"></picture></a>
 
-<a href="https://jsinteractlab.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-carlovers-dark.svg"><img alt="CarLovers, 2023, JavaScript. A car dealership page for practising DOM events, form handling and rendering listings from data." src="assets/p-carlovers-light.svg" width="100%"></picture></a>
+<a href="https://biruni.pro/tools"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-bhub-dark.svg"><img alt="Student Hub on Biruni.pro, 2026. 54 tools in 8 collections for learning, planning, research, administration, money, wellbeing and career." src="assets/p-bhub-light.svg" width="100%"></picture></a>
 
-Source code: [Atlas Globe](https://github.com/MaxiBahrami/atlas-globe), the [JaktHarry client](https://github.com/MaxiBahrami/Jaktharry-Client), [Scientific Calculator](https://github.com/MaxiBahrami/Scientific-Calculator), [Portfolio](https://github.com/MaxiBahrami/portfolio), [Memory Game](https://github.com/MaxiBahrami/MemoryGam) and [CarLovers](https://github.com/MaxiBahrami/JSInteractLab-Bilar). Private projects include a personal finance app, a job-matching application and a retro handheld console that runs in the browser.
+<a href="https://www.hazaramed.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-hazaramed-dark.svg"><img alt="HazaraMed, 2024, HTML, CSS and JavaScript. A Hazaragi–English medical dictionary with more than 360 terms, pronunciation guides and an Android app." src="assets/p-hazaramed-light.svg" width="100%"></picture></a>
+
+<a href="https://maxibahrami.github.io/retro-arcade-handheld/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-arcade-dark.svg"><img alt="Retro Arcade Handheld, 2026, HTML, CSS and JavaScript. A handheld console in the browser with a dot-matrix screen, 8-bit sound and three original games." src="assets/p-arcade-light.svg" width="100%"></picture></a>
+
+Source code: [Atlas Globe](https://github.com/MaxiBahrami/atlas-globe) and the [JaktHarry client](https://github.com/MaxiBahrami/Jaktharry-Client). Private projects also include a personal finance app and a job-matching application.
 
 </details>
 
