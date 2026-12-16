@@ -1,93 +1,95 @@
-<h1 align="center">Hi, I'm Maximilian Bahrami 👋</h1>
-<h3 align="center">Forward Deployed Engineer @ ElevenLabs · Real-time voice AI · Founder, Maxel Digital Solutions</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Maximilian Bahrami. Forward Deployed Engineer at ElevenLabs, founder of Maxel Digital Solutions, based in Stockholm." src="assets/header-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://maximilianbahrami.com"><img src="https://img.shields.io/badge/Website-maximilianbahrami.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/maximilian-bahrami-1086231b3/"><img src="https://img.shields.io/badge/LinkedIn-Maximilian%20Bahrami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:maxibahrami@gmail.com"><img src="https://img.shields.io/badge/Email-maxibahrami%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<p>
+  <a href="mailto:maxibahrami@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img alt="Email maxibahrami@gmail.com" src="assets/btn-email-light.svg" height="38"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/maximilian-bahrami-1086231b3/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img alt="LinkedIn" src="assets/btn-linkedin-light.svg" height="38"></picture></a>
 </p>
 
----
+<br>
 
-### 🎙️ What I do
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
+  <img alt="About" src="assets/h-about-light.svg" width="100%">
+</picture>
 
-I help companies get **real-time voice AI** into production. As a Forward Deployed Engineer at **ElevenLabs**, I work directly with enterprise partners. I turn their requirements into working voice integrations and feed what I learn back to the product team.
+I work on real-time voice AI as a Forward Deployed Engineer at **ElevenLabs**. I work directly with enterprise partners, turn what they need into working voice integrations, and bring what I learn back to the product team.
 
-I also run **Maxel Digital Solutions**, a studio that plans, designs and builds websites, web apps and e-commerce for businesses.
+Next to that I run **Maxel Digital Solutions**, a small studio in Stockholm that plans, designs and builds websites, web apps and online shops. I usually start in Figma and finish in code.
 
-Based in Stockholm, Sweden 🇸🇪 · Open to remote and hybrid work.
+Since 2023 I have also worked in elderly care alongside my studies. I'm open to remote and hybrid work.
 
----
+<br>
 
-### 💼 Experience
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-work-dark.svg">
+  <img alt="Work" src="assets/h-work-light.svg" width="100%">
+</picture>
 
-**Forward Deployed Engineer: ElevenLabs** · *Oct 2026 – present · Remote*
-- **Enterprise voice AI integrations:** custom voice workflows and real-time streaming architectures built on the ElevenLabs API and ElevenAgents SDK
-- **Rapid prototyping:** low-latency proof-of-concept apps in Python, TypeScript and React that speed up client onboarding
-- **Technical optimisation:** solving implementation bottlenecks, Web Audio API latency and audio-stream handling for enterprise partners
-- **Product feedback loop:** turning customer technical feedback into actionable improvements for internal engineering teams
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/role-elevenlabs-dark.svg">
+  <img alt="ElevenLabs, Forward Deployed Engineer, October 2026 to now, remote" src="assets/role-elevenlabs-light.svg" width="100%">
+</picture>
 
-**Founder & CEO: Maxel Digital Solutions** · *Jul 2025 – present · Stockholm*
-- Full-stack websites and web applications, from requirements to deployment
-- UI/UX design, e-commerce builds and business-system integrations
-- Performance optimisation and technical SEO
+- Voice workflows and real-time streaming setups for enterprise customers, built on the ElevenLabs API and the ElevenAgents SDK
+- Low-latency prototypes in Python, TypeScript and React that help new clients get started faster
+- Implementation bottlenecks: Web Audio API latency and audio-stream handling
+- Customer feedback turned into concrete changes for the internal engineering teams
 
-**Healthcare:** I have worked in elderly care since 2023 alongside my studies and engineering work. It taught me how critical systems feel to the people who depend on them.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/role-maxel-dark.svg">
+  <img alt="Maxel Digital Solutions, Founder and CEO, July 2025 to now, Stockholm" src="assets/role-maxel-light.svg" width="100%">
+</picture>
 
----
+- Websites and web apps, from the first requirements to deployment
+- UI/UX design, e-commerce and integrations with business systems
+- Performance work and technical SEO
 
-### 🛠️ Tech stack
+<br>
 
-**Voice & real-time**
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs%20API%20%26%20SDKs-000000?style=flat-square&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Web Audio API](https://img.shields.io/badge/Web%20Audio%20API-4A4A55?style=flat-square)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <img alt="Projects" src="assets/h-projects-light.svg" width="100%">
+</picture>
 
-**Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS/SCSS](https://img.shields.io/badge/CSS%20%2F%20SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<a href="https://biruni.pro"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/biruni-dark.svg">
+  <img alt="Biruni.pro: online tutoring where students find a teacher and get a personal study plan before the first lesson. Lessons run in a built-in room with video, a shared whiteboard and notes, and end with an automatic summary. Built with C#, ASP.NET Core, EF Core, SQL Server, SignalR, Capacitor and Docker." src="assets/biruni-light.svg" width="100%">
+</picture></a>
 
-**Frameworks & backend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+<a href="https://maxibahrami.github.io/atlas-globe/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
+  <img alt="Atlas Globe: a real-time Earth in the browser with the true sun position, day and night, city lights, atmospheric scattering and NASA close-ups. Written from scratch in TypeScript and GLSL on raw WebGL2." src="assets/atlas-light.svg" width="100%">
+</picture></a>
 
-**Data & tools**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+Source for Atlas Globe: <a href="https://github.com/MaxiBahrami/atlas-globe">MaxiBahrami/atlas-globe</a>. Smaller projects: <a href="https://github.com/MaxiBahrami/Jaktharry-Client">Jaktharry</a> (React client for a full-stack app), min-ekonomi (personal finance), Arbetsförmedling (job matching), a retro arcade team game and a scientific calculator.
 
----
+<br>
 
-### 🚀 Featured projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-toolkit-dark.svg">
+  <img alt="Toolkit" src="assets/h-toolkit-light.svg" width="100%">
+</picture>
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[Biruni.pro](https://biruni.pro)** | Live online tutoring platform (EDUFY). Students find a teacher and get a personal study plan with a timeline before the first lesson. Lessons run in a built-in lesson room with video, a shared whiteboard, notes and an automatic summary. Includes spaced-repetition review, quizzes, AI study tools, progress tracking and learning games, and teachers can sign up to teach and earn | C# / ASP.NET Core (.NET 10), Entity Framework Core, SQL Server, SignalR, JavaScript, CSS/SCSS, Capacitor (iOS & Android), Docker, Render |
-| **Other** | Jaktharry (full-stack app with React client), min-ekonomi (personal finance), Arbetsförmedling (job matching), Retro Arcade Team Game and a Scientific Calculator | React, JavaScript, ASP.NET (C#), SQLite |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+  <img alt="Voice and real-time: ElevenLabs API and SDKs, WebSockets, Web Audio API, REST APIs. Languages: TypeScript, JavaScript, Python, C#, HTML, CSS and SCSS, SQL. Frameworks: React, Angular, Node.js, Express, ASP.NET Core. Data and tools: MySQL, SQL Server, SQLite, MongoDB, Git, Figma, Stripe, Render." src="assets/toolkit-light.svg" width="100%">
+</picture>
 
----
+<br>
 
-### 🎓 Education
-- **BSc Computing**, Arden University (UK) · 2025 – 2026
-- **BSc Nursing (Sjuksköterskeprogrammet, 180 ECTS)**, Örebro University · 2025 – 2028 (ongoing)
-- **Web Development** (Higher Vocational Education, YH-examen), TUC Yrkeshögskola · 2022 – 2025
-- **Diploma in Network Technology** (Nätverkstekniker), Astar · 2022
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-education-dark.svg">
+  <img alt="Education" src="assets/h-education-light.svg" width="100%">
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
+  <img alt="BSc Computing, Arden University UK, 2025 to 2026. BSc Nursing (Sjuksköterskeprogrammet, 180 ECTS), Örebro University, 2025 to 2028, in progress. Web Development, Higher Vocational Education (YH), TUC Yrkeshögskola, 2022 to 2025. Diploma in Network Technology (Nätverkstekniker), Astar, 2022." src="assets/education-light.svg" width="100%">
+</picture>
 
+<br>
 
-<p align="center">💬 Want to talk voice AI, real-time audio or a web project? <a href="mailto:maxibahrami@gmail.com">Get in touch</a>.</p>
+Working on voice AI, real-time audio or a web project? <a href="mailto:maxibahrami@gmail.com">Write to me</a> or find me on <a href="https://www.linkedin.com/in/maximilian-bahrami-1086231b3/">LinkedIn</a>.
