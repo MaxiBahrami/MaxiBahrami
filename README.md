@@ -18,7 +18,7 @@ I also lead **Maxel Digital Solutions**, a studio in Stockholm that plans, desig
 
 Alongside my engineering work, I have worked in elderly care since 2023. Based in Stockholm and open to remote and hybrid collaboration.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg"><img alt="Currently. Building: Atlas on Biruni.pro, a city exploration game that starts on a real-time globe. Studying: BSc Nursing, Örebro University, 2025 to 2028. Next, from February 2027: Master's in Cybersecurity, University of Derby, UK. Running: Maxel Digital Solutions, a web studio in Stockholm." src="assets/currently-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/currently-dark.svg"><img alt="Currently. Building: Atlas on Biruni.pro, a city exploration game that starts on a real-time globe. Studying: Master's in Cybersecurity, University of Derby, UK, from February 2027, and BSc Nursing, Örebro University, 2025 to 2028. Running: Maxel Digital Solutions, a web studio in Stockholm." src="assets/currently-light.svg" width="100%"></picture>
 
 <br>
 
