@@ -1,0 +1,15 @@
+# Mac and editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets: never upload
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and logs
+node_modules/
+*.log
